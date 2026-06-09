@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.h5
+*.ipynb
+env/
+*.log
+*.png
+eval_outputs/
